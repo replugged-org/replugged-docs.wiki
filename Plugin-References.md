@@ -7,7 +7,7 @@ A list of Helpful References can be found here.
 
 [Notey](https://github.com/GriefMoDz/notey/blob/dev/index.jsx#L129-L150)
 
-[Holy-Notes](https://github.com/SammCheese/holy-notes/blob/powercord/index.js#L28-L44)
+[Holy-Notes](https://github.com/GriefMoDz/notey/blob/dev/index.jsx#L231-L255)
 
 ### Toolbar
 ![Toolbar](https://image.sammcheese.net/7DdM1CA.jpg)
