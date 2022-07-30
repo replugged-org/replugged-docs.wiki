@@ -1,4 +1,5 @@
-# Welcome to the Powercord-Docs wiki!
+# Welcome to the Replugged-Docs wiki!
+## Replugged is currently undergoing a massive change, so Guidelines may not be 100% accurate anymore
 
 ## Guidelines
 
@@ -81,6 +82,6 @@ If you want to make a plugin that already exists, prefer contributing to the alr
 
 
 ## Disclaimer
-***I AM IN NO WAY A PROFESSIONAL NOR A DEVELOPER OF POWERCORD, INFORMATION MAY BE FALSE, INCOMPLETE OR ONLY SCRATCHING THE SURFACE!***
+***I AM IN NO WAY A PROFESSIONAL NOR A DEVELOPER OF REPLUGGED, INFORMATION MAY BE FALSE, INCOMPLETE OR ONLY SCRATCHING THE SURFACE!***
 
-For more Help, ask in the [Powercord Server](https://discord.gg/gRn9JGaUKY), The Developers may help you with making your Plugins there.
+For more Help, ask in the [Replugged Server](https://discord.gg/7UVtt84pNy), The Developers may help you with making your Plugins there.
